@@ -1,0 +1,9 @@
+# /Desert Rose Classic Brother and SSister/
+
+Canonical Origin: https://haseeb-demo.github.io/desert-rose-classic-brother-and-ssister
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/desert-rose-classic-brother-and-ssister/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/desert-rose-classic-brother-and-ssister/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/desert-rose-classic-brother-and-ssister/robots.txt): Crawler rules and permissions.
